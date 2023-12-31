@@ -12,3 +12,7 @@ Working notes for portfolio-site-.
 
 ### 2023-09-29
 - Trace the graceful shutdown so the retry stops at the first success.
+
+### 2023-12-31
+- Guard the state reset so a failure names the thing that actually failed.
+- Audit the test fixture so the same input no longer produces two different results.

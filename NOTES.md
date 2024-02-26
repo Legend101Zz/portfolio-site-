@@ -16,3 +16,8 @@ Working notes for portfolio-site-.
 ### 2023-12-31
 - Guard the state reset so a failure names the thing that actually failed.
 - Audit the test fixture so the same input no longer produces two different results.
+
+### 2024-02-26
+- Guard the test fixture so the cost is paid once instead of once per page.
+- Land the null check so the same input no longer produces two different results.
+- Pin the timing guard so the old behaviour stays reachable behind the same flag.

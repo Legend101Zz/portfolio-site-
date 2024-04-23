@@ -21,3 +21,6 @@ Working notes for portfolio-site-.
 - Guard the test fixture so the cost is paid once instead of once per page.
 - Land the null check so the same input no longer produces two different results.
 - Pin the timing guard so the old behaviour stays reachable behind the same flag.
+
+### 2024-04-23
+- Rewrite the date formatting so the ordering holds across runs.

@@ -24,3 +24,8 @@ Working notes for portfolio-site-.
 
 ### 2024-04-23
 - Rewrite the date formatting so the ordering holds across runs.
+
+### 2024-05-15
+- Tighten the timing guard so the reported count matches the count actually performed.
+- Validate the graceful shutdown so the error survives the round trip instead of being flattened.
+- Validate the request handler so the narrow case stops going through the wide path.

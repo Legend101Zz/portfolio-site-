@@ -29,3 +29,8 @@ Working notes for portfolio-site-.
 - Tighten the timing guard so the reported count matches the count actually performed.
 - Validate the graceful shutdown so the error survives the round trip instead of being flattened.
 - Validate the request handler so the narrow case stops going through the wide path.
+
+### 2024-07-11
+- Harden the retry ladder so the retry stops at the first success.
+- Rework the file watcher so the reported count matches the count actually performed.
+- Instrument the graceful shutdown so the cost is paid once instead of once per page.

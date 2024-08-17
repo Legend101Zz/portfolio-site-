@@ -34,3 +34,8 @@ Working notes for portfolio-site-.
 - Harden the retry ladder so the retry stops at the first success.
 - Rework the file watcher so the reported count matches the count actually performed.
 - Instrument the graceful shutdown so the cost is paid once instead of once per page.
+
+### 2024-08-17
+- Rework the read path so the slow path is only taken when it is needed.
+- Tighten the log line so the same input no longer produces two different results.
+- Land the write path so the retry stops at the first success.

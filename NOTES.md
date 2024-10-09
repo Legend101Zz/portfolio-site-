@@ -39,3 +39,8 @@ Working notes for portfolio-site-.
 - Rework the read path so the slow path is only taken when it is needed.
 - Tighten the log line so the same input no longer produces two different results.
 - Land the write path so the retry stops at the first success.
+
+### 2024-10-09
+- Correct the config loader so the two paths can no longer disagree.
+- Rewrite the timing guard so a truncated input is rejected rather than silently accepted.
+- Fix the file watcher so the two paths can no longer disagree.

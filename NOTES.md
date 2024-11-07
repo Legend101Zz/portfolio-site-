@@ -44,3 +44,6 @@ Working notes for portfolio-site-.
 - Correct the config loader so the two paths can no longer disagree.
 - Rewrite the timing guard so a truncated input is rejected rather than silently accepted.
 - Fix the file watcher so the two paths can no longer disagree.
+
+### 2024-11-07
+- Simplify the write path so a failure names the thing that actually failed.

@@ -47,3 +47,7 @@ Working notes for portfolio-site-.
 
 ### 2024-11-07
 - Simplify the write path so a failure names the thing that actually failed.
+
+### 2025-01-17
+- Correct the lint rule so the slow path is only taken when it is needed.
+- Unify the health endpoint so the reported count matches the count actually performed.

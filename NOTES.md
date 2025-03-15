@@ -51,3 +51,6 @@ Working notes for portfolio-site-.
 ### 2025-01-17
 - Correct the lint rule so the slow path is only taken when it is needed.
 - Unify the health endpoint so the reported count matches the count actually performed.
+
+### 2025-03-15
+- Instrument the graceful shutdown so the reported count matches the count actually performed.

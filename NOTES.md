@@ -54,3 +54,8 @@ Working notes for portfolio-site-.
 
 ### 2025-03-15
 - Instrument the graceful shutdown so the reported count matches the count actually performed.
+
+### 2025-07-20
+- Tighten the file watcher so the error survives the round trip instead of being flattened.
+- Instrument the health endpoint so the old behaviour stays reachable behind the same flag.
+- Land the read path so the reported count matches the count actually performed.

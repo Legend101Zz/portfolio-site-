@@ -59,3 +59,6 @@ Working notes for portfolio-site-.
 - Tighten the file watcher so the error survives the round trip instead of being flattened.
 - Instrument the health endpoint so the old behaviour stays reachable behind the same flag.
 - Land the read path so the reported count matches the count actually performed.
+
+### 2025-10-19
+- Unify the environment variable so a truncated input is rejected rather than silently accepted.
